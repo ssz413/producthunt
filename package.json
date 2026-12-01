@@ -3,20 +3,20 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "nuxt",
+    "dev": "nuxt dev",
     "build": "nuxt build",
     "start": "nuxt start",
     "generate": "nuxt generate"
   },
   "dependencies": {
-    "core-js": "^3.25.3",
-    "nuxt": "^2.15.8",
-    "vue": "^2.7.10",
-    "vue-server-renderer": "^2.7.10",
-    "vue-template-compiler": "^2.7.10"
+    "consola": "^3.4.2",
+    "core-js": "^3.32.2",
+    "nuxt": "3.17.2",
+    "vite": "^7.1.3",
+    "vue": "^3.4.0"
   },
   "devDependencies": {
-    "@nuxtjs/tailwindcss": "^5.3.3",
-    "postcss": "^8.4.17"
+    "@nuxtjs/tailwindcss": "7.0.0-beta.0",
+    "postcss": "^8.4.31"
   }
 }
