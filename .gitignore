@@ -68,6 +68,13 @@ typings/
 # nuxt.js build output
 .nuxt
 
+# nitro build output
+.output
+
+# Cloudflare / Wrangler
+.wrangler
+.dev.vars
+
 # Nuxt generate
 dist
 

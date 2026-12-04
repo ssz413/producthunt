@@ -9,7 +9,7 @@ export default defineEventHandler(async (event) => {
   }
 
   try {
-    const translated = await translateToZh(text)
+    const translated = await translateToZh(event, text)
     return { translated }
   } catch (err) {
     throw createError({
