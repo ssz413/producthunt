@@ -9,6 +9,11 @@ const host = X_IDE_SPACE_KEY
 export default defineNuxtConfig({
   compatibilityDate: '2024-11-01',
 
+  // 以 Cloudflare Workers 作为部署目标
+  nitro: {
+    preset: 'cloudflare_module',
+  },
+
   css: ['~/assets/css/main.css'],
 
   app: {
@@ -29,7 +34,8 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     // 私有配置：仅在服务端可读，用于访问 Product Hunt GraphQL API
-    productHuntToken: process.env.PRODUCTHUNT_TOKEN || '',
+    // Cloudflare 部署时推荐通过 `wrangler secret put NUXT_PRODUCT_HUNT_TOKEN` 注入
+    productHuntToken: process.env.NUXT_PRODUCT_HUNT_TOKEN || process.env.PRODUCTHUNT_TOKEN || '',
     public: {
       baseUrl: host,
     },
